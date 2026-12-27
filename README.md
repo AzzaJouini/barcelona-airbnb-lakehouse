@@ -41,6 +41,14 @@ flowchart LR
 
 ![Error of each model and most useful variables](images/price_model.png)
 
+## Power BI report
+
+![Page 1: revenue exposed in 2028](images/powerbi_page_1.png)
+
+![Page 2: neighbourhoods and scenario](images/powerbi_page_2.png)
+
+![Page 3: demand and prices](images/powerbi_page_3.png)
+
 ## Repository
 
 | Path | Content |
@@ -51,7 +59,7 @@ flowchart LR
 | `notebooks/11` | Price model |
 | `notebooks/12` to `14` | Job, dashboard and Genie space, created by code |
 | `data/` | Income and population by neighbourhood |
-| `powerbi/` | Power BI project, compressed (open `Barcelona.pbip` after extracting it) |
+| `powerbi/` | Power BI project, compressed (open `Barcelona.pbip` after extracting it), and the report as a PDF |
 | `images/` | Figures of this page |
 
 ## How to run it
