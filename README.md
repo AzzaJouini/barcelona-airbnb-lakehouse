@@ -60,6 +60,7 @@ flowchart LR
 | `notebooks/12` to `14` | Job, dashboard and Genie space, created by code |
 | `data/` | Income and population by neighbourhood |
 | `powerbi/` | Power BI project, compressed (open `Barcelona.pbip` after extracting it), and the report as a PDF |
+| `report/` | Project report (PDF) |
 | `images/` | Figures of this page |
 
 ## How to run it
