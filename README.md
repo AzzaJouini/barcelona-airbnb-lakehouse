@@ -16,6 +16,8 @@ Figures describe the listings visible on Airbnb on 17 September 2026. Revenue is
 | What drives the price? | Room type, nights booked, number of guests, day of arrival |
 | How precise is the price model? | Average error of €60.8 per night, 40% below the median baseline |
 
+![Tourist flats per 1,000 residents, by neighbourhood](images/exposed_map.png)
+
 ## Architecture
 
 ```mermaid
@@ -31,6 +33,14 @@ flowchart LR
   G --> M[Price model]
 ```
 
+## Data model
+
+![Three fact tables and five dimensions](images/star_schema.png)
+
+## Price model
+
+![Error of each model and most useful variables](images/price_model.png)
+
 ## Repository
 
 | Path | Content |
@@ -41,7 +51,8 @@ flowchart LR
 | `notebooks/11` | Price model |
 | `notebooks/12` to `14` | Job, dashboard and Genie space, created by code |
 | `data/` | Income and population by neighbourhood |
-| `powerbi/` | Power BI project (`Barcelona.pbip`) |
+| `powerbi/` | Power BI project, compressed (open `Barcelona.pbip` after extracting it) |
+| `images/` | Figures of this page |
 
 ## How to run it
 
@@ -49,7 +60,7 @@ flowchart LR
 2. Optional: run `02a_postgres_secret` once to save a PostgreSQL connection string in a Databricks secret. Without it, hosts are read from the listings file.
 3. Run `12_create_job`. It creates the job and starts it.
 4. Run `13_create_dashboard` and `14_create_genie_space`.
-5. For Power BI, open `powerbi/Barcelona.pbip` and refresh. In another workspace, first change the server address and the HTTP path of the queries.
+5. For Power BI, extract `powerbi/Barcelona_powerbi_project.zip`, open `Barcelona.pbip` and refresh. In another workspace, first change the server address and the HTTP path of the queries.
 
 ## Data sources
 
